@@ -1,6 +1,6 @@
 {
   "benchmark": "arc-agi-2",
-  "fetched_at": "2026-11-23T18:02:54+00:00",
+  "fetched_at": "2026-11-30T19:07:51+00:00",
   "meta": {
     "url": "https://arcprize.org/leaderboard",
     "dataset": "v2_Semi_Private"
@@ -3811,6 +3811,45 @@
       "release_date": "2026-11-20",
       "notes": [
         "Evaluation conducted with 'xhigh' reasoning effort using the standard harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon (High)",
+      "score": 90.833,
+      "ci": null,
+      "effort": "high",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'high' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon (Medium)",
+      "score": 93.75,
+      "ci": null,
+      "effort": "medium",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'medium' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon (Low)",
+      "score": 93.75,
+      "ci": null,
+      "effort": "low",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'low' reasoning effort using the standard harness."
       ]
     }
   ]

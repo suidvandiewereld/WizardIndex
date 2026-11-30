@@ -1,12 +1,51 @@
 {
   "benchmark": "frontiermath",
-  "fetched_at": "2026-11-23T18:02:54+00:00",
+  "fetched_at": "2026-11-30T19:07:51+00:00",
   "meta": {
     "url": "https://epoch.ai/frontiermath",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "frontiermath",
+      "model": "muse-ember-1-0",
+      "model_raw": "muse-ember-1.0_max",
+      "score": 72.632,
+      "ci": 5.19,
+      "effort": "max",
+      "org": "Meta AI",
+      "release_date": "2026-11-09",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "gpt-6-2-sol",
+      "model_raw": "gpt-6.2-sol_max",
+      "score": 92.632,
+      "ci": 3.04,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-11-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "qwen4",
+      "model_raw": "qwen4-max_xhigh",
+      "score": 78.596,
+      "ci": 4.77,
+      "effort": "xhigh",
+      "org": "Alibaba",
+      "release_date": "2026-11-16",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "frontiermath",
       "model": "gemini-4-neon",

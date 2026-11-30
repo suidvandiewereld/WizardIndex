@@ -1,6 +1,6 @@
 {
   "benchmark": "ebr-bench",
-  "fetched_at": "2026-11-23T18:02:56+00:00",
+  "fetched_at": "2026-11-30T19:07:53+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks/ebr-bench",
     "via": "https://epoch.ai/benchmarks",
@@ -41,7 +41,7 @@
       "ci": 4.76,
       "effort": "max",
       "org": "Meta AI",
-      "release_date": null,
+      "release_date": "2026-11-09",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

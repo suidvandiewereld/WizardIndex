@@ -1,12 +1,38 @@
 {
   "benchmark": "ale-bench",
-  "fetched_at": "2026-11-23T18:02:57+00:00",
+  "fetched_at": "2026-11-30T19:07:54+00:00",
   "meta": {
     "url": "https://sakanaai.github.io/ALE-Bench-Leaderboard/",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "ale-bench",
+      "model": "gpt-6-2-sol",
+      "model_raw": "gpt-6.2-sol-max",
+      "score": 3036.03,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-11-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "ale-bench",
+      "model": "gpt-6-2-astra",
+      "model_raw": "gpt-6.2-astra-max",
+      "score": 3017.12,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-11-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "ale-bench",
       "model": "gpt-6-astra",
@@ -42,6 +68,19 @@
       "effort": "max",
       "org": "OpenAI",
       "release_date": "2026-10-26",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "ale-bench",
+      "model": "gemini-4-neon",
+      "model_raw": "gemini-4-neon-high",
+      "score": 2571.62,
+      "ci": null,
+      "effort": "high",
+      "org": "Google DeepMind",
+      "release_date": "2026-11-18",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
@@ -198,6 +237,19 @@
       "effort": "max",
       "org": "Moonshot",
       "release_date": "2026-10-23",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "ale-bench",
+      "model": "qwen4",
+      "model_raw": "qwen4-max-xhigh",
+      "score": 1830.97,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Alibaba",
+      "release_date": "2026-11-16",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
@@ -1602,6 +1654,19 @@
       "effort": null,
       "org": "Ant Group",
       "release_date": "2026-05-14",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "ale-bench",
+      "model": "qwen3-7-flash",
+      "model_raw": "qwen3.7-flash",
+      "score": 420.1,
+      "ci": null,
+      "effort": null,
+      "org": "Alibaba",
+      "release_date": "2026-07-27",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
